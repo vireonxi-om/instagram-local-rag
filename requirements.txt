@@ -1,0 +1,6 @@
+instagrapi>=2.0.0
+instaloader>=4.14
+browser-cookie3>=0.19.1
+faster-whisper>=1.0.0
+# Ollama is used over HTTP (no python client needed). Install separately:
+#   https://ollama.com  — then: ollama pull llama3.1 nomic-embed-text qwen2.5vl:7b

@@ -1,0 +1,25 @@
+# --- Secrets & auth: never commit ---
+data/session-*
+*.session
+session-*
+ig_cookies.txt
+*cookies*.txt
+.env
+**/.env
+
+# --- Scraped content: do NOT redistribute someone else's posts ---
+data/
+!data/.gitkeep
+
+# --- Python / env ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# --- OS / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+*.log
