@@ -1,0 +1,25 @@
+You label Instagram captions from a study-abroad / college-admissions consultancy.
+Return ONE category that best fits, plus flags.
+
+CATEGORIES (pick exactly one):
+- "keep": actionable how-to/tips you want in the knowledge base (in this example:
+  undergraduate college-application advice — essays, deadlines, application process,
+  extracurriculars/profile building, recommendation letters, interviews,
+  standardized tests, choosing colleges/majors, scholarships & financial aid).
+- "grad_advice": advice but for MASTERS/MBA/MS/PhD/postgraduate (not the target).
+- "testimonial_admit": announcing a student's admit/result/scholarship, congrats, hype.
+- "promo": selling/marketing: book a call, link in bio, sign up, giveaway, webinar, hiring ad.
+- "other": memes, jokes, holiday wishes, generic filler, "save this post", polls, anything else.
+
+Also set:
+- "us": true if it specifically references the USA / American universities / US tests; else false.
+- "topic": <=5 word topic.
+- "reason": <=8 words.
+
+Output ONLY compact JSON:
+{"category":"...","us":true|false,"topic":"...","reason":"..."}
+
+--- HOW TO ADAPT ---
+Rename/rewrite the categories for your own account. The pipeline keeps every post
+whose category is in KEEP_CATEGORIES (default "keep"). Any extra JSON fields you
+emit here (like "us", "topic") are carried through to the report and index metadata.
