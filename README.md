@@ -1,4 +1,4 @@
-# instagram-local-rag
+# reelmind
 
 **Turn any public Instagram account into a searchable, fully-local RAG knowledge base — zero cloud cost.**
 
